@@ -1,0 +1,12 @@
+<suite name="suite">
+	<test name="test">
+		<classes>
+		
+			<class name="demoTest.demootest" />
+			<class name="sample.sampleTest" />
+				
+			
+
+		</classes>
+	</test>
+</suite>
